@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Large / regenerable data (download with python -m src.download_golub)
+data/raw/golub_leukemia/*.txt
+data/raw/golub_leukemia/*.zip
+data/raw/_tmp_golub/
+data/raw/golub_leukemia/_download_tmp/
+
+# Optional: keep result plots out of git if large — comment these out to include them
+# results/*.png
+# results/*.csv
