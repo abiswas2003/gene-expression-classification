@@ -83,7 +83,7 @@ To open the notebook interactively in Jupyter:
 python -m jupyter notebook notebooks/exploratory_analysis.ipynb
 ```
 
-In **Cursor/VS Code**, open the notebook and choose the kernel via the kernel picker in the top-right: **Python (bio_project)** or **`.venv/bin/python`**. That is a UI action — do not type it in the terminal.
+In **VS Code**, open the notebook and choose the kernel via the kernel picker in the top-right: **Python (bio_project)** or **`.venv/bin/python`**. That is a UI action — do not type it in the terminal.
 
 ## Quick start (Phase 3 — model training & evaluation)
 
